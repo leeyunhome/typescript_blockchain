@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/leeyunhome/typescript_blockchain#readme",
   "devDependencies": {
-    "tsc-watch": "^4.2.3"
+    "tsc-watch": "^4.6.2"
   }
 }
